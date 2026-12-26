@@ -125,11 +125,11 @@ If you use this code or the associated datasets, please cite the corresponding r
 
 **Research note:**  
 [Full title of the note].  
-Zenodo. DOI: [to be added].
+Zenodo. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641981.svg)](https://doi.org/10.5281/zenodo.25641981)
 
 **Computational datasets:**  
 Extremal Goldbach Deviations - Computational Data.  
-Zenodo. DOI: [to be added].
+Zenodo. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641648.svg)](https://doi.org/10.5281/zenodo.25641648)
 
 ## License
 
